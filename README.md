@@ -1,5 +1,7 @@
 # Commutator
 
+> **Moved.** Commutator now lives in the Geas repo, in [`commutator/`](https://github.com/armature-ai-labs/geas/tree/main/commutator), with its full history. It is still its own Cargo workspace and can be used without the rest of Geas. This repo is archived (read-only). New issues and changes: [armature-ai-labs/geas](https://github.com/armature-ai-labs/geas).
+
 **An open-source AI gateway for robots.** Commutator routes every robot request to the right model, on the right compute, inside a safety envelope that no model can override.
 
 A robot doesn't run one model. A pick needs a vision-language-action policy at 30 Hz, "what's on the shelf?" needs a vision-language model, a ten-step chore needs a planner, and "stop!" needs no model at all. Commutator decides which model handles each request, where it runs (onboard, an edge GPU, the cloud or a browser), what it falls back to, and, in later releases, when it may use the GPU and what limits apply to its output before anything reaches the motors.
